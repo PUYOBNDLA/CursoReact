@@ -13,7 +13,7 @@ function App() {
   } 
   
   const manejarClic = () => {
-    setNumClics([...numClics, 'Julian']);
+    setNumClics([...numClics, 'Pepe']);
   }
 
   const reiniciarContador = () => {
